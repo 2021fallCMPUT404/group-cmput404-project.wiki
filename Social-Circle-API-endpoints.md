@@ -22,10 +22,33 @@ PUT: replace the post with provided id.
 DELETE: delete the post with the provided id.
 
 URL: https://cmput404-socialdist-project.herokuapp.com/post/get_comments_from_post/<int:post_id>
-GET: get all the comment under the post with provided post id.
+GET: get all the comments under the post with provided post id.
 
 
+URL: https://cmput404-socialdist-project.herokuapp.com/post/manage_post_comment/<int:post_id>
+POST: post a comment under the post with provided post id.
+DELETE: delete all the comments under that post with provided post id.
 
+URL: https://cmput404-socialdist-project.herokuapp.com/post/request_comment/<int:comment_id>
+GET: get a comment with provided comment id.
+
+URL: https://cmput404-socialdist-project.herokuapp.com/post/crud_comment/<int:comment_id>
+PUT: replace the comment with the provided comment id.
+DELETE: delete the comment with the provide comment id.
+
+URL: https://cmput404-socialdist-project.herokuapp.com/post/get_likes_from_post/<int:post_id>
+GET: get all the like under a particular post with provided post id.
+
+URL: https://cmput404-socialdist-project.herokuapp.com/post/manage_post_like/<int:post_id>
+POST: add a like to the post with provided post id.
+DELETE: delete all the likes under the post with provided post id.
+
+URL: https://cmput404-socialdist-project.herokuapp.com/post/request_like/<int:like_id>
+GET: get a like with provided like id.
+
+URL: https://cmput404-socialdist-project.herokuapp.com/post/crud_like/<int:like_id>
+PUT: replace the like under a post with provided like id.
+DELETE: delete the like with provided like id.
 
 
 
