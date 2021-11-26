@@ -2,6 +2,7 @@ UI:
 - need to establish a color palette and theme to make entire app look pleasing. 
 - make layout of app consistent across all pages
 - fix back button
+- make it responsive. Changing window sizes messes up the css right now
 
 
 Server admin:
@@ -17,5 +18,9 @@ Test functionality:
     - follow
     - friend request
     - share
+
+Git hub activity:
+- fix css and layout
+
 
 
