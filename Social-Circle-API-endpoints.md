@@ -64,7 +64,7 @@ POST: add or update a user
 DELETE: Delete a user
 
 
-URL: https://cmput404-socialdist-project.herokuapp.com/authors/userGet/<int:User_id>/
+URL: https://cmput404-socialdist-project.herokuapp.com/authors/userGet/<int:User_id>/ \n
 GET: Retrieves a specific user
 
 
