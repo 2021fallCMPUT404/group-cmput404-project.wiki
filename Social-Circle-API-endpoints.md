@@ -61,5 +61,38 @@ Authors
 URL: https://cmput404-socialdist-project.herokuapp.com/authors/
 GET: retrieve users on the server
 POST: add or update a user
-DELETE: Delete a user 
+DELETE: Delete a user
+
+
+URL: https://cmput404-socialdist-project.herokuapp.com/authors/userGet/<int:User_id>/
+GET: Retrieves a specific user
+
+
+URL: https://cmput404-socialdist-project.herokuapp.com/authors/<int:User_id>/
+POST: Updates a specific user profile
+
+
+URL: https://cmput404-socialdist-project.herokuapp.com/authors/<int:User_id>/followers/
+GET: Retrieve a list of followers of user
+
+
+URL: https://cmput404-socialdist-project.herokuapp.com/authors/<int:User_id>/following/
+GET: Retrieve a list the user is following
+
+
+URL: https://cmput404-socialdist-project.herokuapp.com/authors/<int:User_id>/get-followers/<int:Foreign_id>/
+GET: Retrieves if the foreign_id user is following user
+
+
+URL: https://cmput404-socialdist-project.herokuapp.com/authors/<int:User_id>/followers/<int:Foreign_id>/
+PUT: Foreign_id user will start following user_id user
+DELETE: Foreign_id user will stop following user_id user
+
+
+URL: https://cmput404-socialdist-project.herokuapp.com/authors/<int:User_id>/posts/<int:post_id>/comments
+GET: Retrieves a list of comments of a specific post from the specified post author
+PUT: Puts a comment on the specified post (Not implemented yet)
+
+
+
 
