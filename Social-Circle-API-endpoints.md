@@ -151,152 +151,6 @@ Returns JSON of all the posts on the server correctly formatted
 * PUT: replace the post with provided id.
 * DELETE: delete the post with the provided id.
 
-
-* URL: https://cmput404-socialdist-project.herokuapp.com/post/get_comments_from_post/<int:post_id>
-* GET: get all the comments under the post with provided post id.
-* Example:
-
-```
-{
-        "type": "comment",
-        "author": {
-            "username": "1",
-            "email": "1@ualberta.ca",
-            "first_name": "1",
-            "last_name": "1",
-            "type": "author",
-            "id": 1,
-            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
-            "host": "https://cmput404-socialdist-project.herokuapp.com/",
-            "displayName": "1",
-            "github": "JohnChen97",
-            "bio": "1",
-            "profileImage": "/media/profile_picture/default_picture.png",
-            "user": 1
-        },
-        "post": 1,
-        "comment_body": "This is a comment",
-        "comment_created": "2021-12-03T15:44:06.662015-07:00",
-        "like": [
-            1
-        ],
-        "id": "466b2714-35a9-44b5-98f2-30d4d7eb5d25"
-    }
-```
-
-
-* URL: https://cmput404-socialdist-project.herokuapp.com/post/manage_post_comment/<int:post_id>
-* POST: post a comment under the post with provided post id.
-* DELETE: delete all the comments under that post with provided post id.
-
-* URL: https://cmput404-socialdist-project.herokuapp.com/post/request_comment/<int:comment_id>
-* GET: get a comment with provided comment id.
-* Example:
-```
-{
-        "type": "comment",
-        "author": {
-            "username": "1",
-            "email": "1@ualberta.ca",
-            "first_name": "1",
-            "last_name": "1",
-            "type": "author",
-            "id": 1,
-            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
-            "host": "https://cmput404-socialdist-project.herokuapp.com/",
-            "displayName": "1",
-            "github": "JohnChen97",
-            "bio": "1",
-            "profileImage": "/media/profile_picture/default_picture.png",
-            "user": 1
-        },
-        "post": 1,
-        "comment_body": "This is a comment",
-        "comment_created": "2021-12-03T15:44:06.662015-07:00",
-        "like": [
-            1
-        ],
-        "id": "466b2714-35a9-44b5-98f2-30d4d7eb5d25"
-    }
-
-```
-
-* URL: https://cmput404-socialdist-project.herokuapp.com/post/crud_comment/<int:comment_id>
-* PUT: replace the comment with the provided comment id.
-* DELETE: delete the comment with the provide comment id.
-
-
-* URL: https://cmput404-socialdist-project.herokuapp.com/post/get_likes_from_post/<int:post_id>
-* GET: get all the like under a particular post with provided post id.
-* Example:
-
-```
-{
-        "type": "like",
-        "user": {
-            "username": "1",
-            "email": "1@ualberta.ca",
-            "first_name": "1",
-            "last_name": "1",
-            "type": "author",
-            "id": 1,
-            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
-            "host": "https://cmput404-socialdist-project.herokuapp.com/",
-            "displayName": "1",
-            "github": "JohnChen97",
-            "bio": "1",
-            "profileImage": "/media/profile_picture/default_picture.png",
-            "user": 1
-        },
-        "liked_object": "post/PushEvent/comments/15ba83fc-b52c-497a-aa11-fbd65bcda967",
-        "object": "https://cmput404-socialdist-project.herokuapp.com/author/1/post/1",
-        "@context": "https://cmput404-socialdist-project.herokuapp.com/post/feed",
-        "summary": "1 Likes your post"
-    }
-
-```
-
-
-* URL: https://cmput404-socialdist-project.herokuapp.com/post/manage_post_like/<int:post_id>
-* POST: add a like to the post with provided post id.
-* DELETE: delete all the likes under the post with provided post id.
-
-* URL: https://cmput404-socialdist-project.herokuapp.com/post/request_like/<int:like_id>
-* GET: get a like with provided like id.
-* Example:
-
-```
-{
-        "type": "like",
-        "user": {
-            "username": "1",
-            "email": "1@ualberta.ca",
-            "first_name": "1",
-            "last_name": "1",
-            "type": "author",
-            "id": 1,
-            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
-            "host": "https://cmput404-socialdist-project.herokuapp.com/",
-            "displayName": "1",
-            "github": "JohnChen97",
-            "bio": "1",
-            "profileImage": "/media/profile_picture/default_picture.png",
-            "user": 1
-        },
-        "liked_object": "post/PushEvent/comments/15ba83fc-b52c-497a-aa11-fbd65bcda967",
-        "object": "https://cmput404-socialdist-project.herokuapp.com/author/1/post/1",
-        "@context": "https://cmput404-socialdist-project.herokuapp.com/post/feed",
-        "summary": "1 Likes your post"
-    }
-
-```
-
-
-* URL: https://cmput404-socialdist-project.herokuapp.com/post/crud_like/<int:like_id>
-* PUT: replace the like under a post with provided like id.
-* DELETE: delete the like with provided like id.
-
-
 # Authors
 * URL: https://cmput404-socialdist-project.herokuapp.com/authors/
 * GET: retrieve users on the server
@@ -418,6 +272,115 @@ Returns JSON of all the posts on the server correctly formatted
 * DELETE: Foreign_id user will stop following user_id user
 
 
+
+
+# Likes
+* URL: https://cmput404-socialdist-project.herokuapp.com/post/get_likes_from_post/<int:post_id>
+* GET: get all the like under a particular post with provided post id.
+* Example:
+
+```
+{
+        "type": "like",
+        "user": {
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        },
+        "liked_object": "post/PushEvent/comments/15ba83fc-b52c-497a-aa11-fbd65bcda967",
+        "object": "https://cmput404-socialdist-project.herokuapp.com/author/1/post/1",
+        "@context": "https://cmput404-socialdist-project.herokuapp.com/post/feed",
+        "summary": "1 Likes your post"
+    }
+
+```
+* URL: https://cmput404-socialdist-project.herokuapp.com/post/crud_like/<int:like_id>
+* PUT: replace the like under a post with provided like id.
+* DELETE: delete the like with provided like id.
+
+* URL: https://cmput404-socialdist-project.herokuapp.com/post/manage_post_like/<int:post_id>
+* POST: add a like to the post with provided post id.
+* DELETE: delete all the likes under the post with provided post id.
+
+* URL: https://cmput404-socialdist-project.herokuapp.com/post/request_like/<int:like_id>
+* GET: get a like with provided like id.
+* Example:
+
+```
+{
+        "type": "like",
+        "user": {
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        },
+        "liked_object": "post/PushEvent/comments/15ba83fc-b52c-497a-aa11-fbd65bcda967",
+        "object": "https://cmput404-socialdist-project.herokuapp.com/author/1/post/1",
+        "@context": "https://cmput404-socialdist-project.herokuapp.com/post/feed",
+        "summary": "1 Likes your post"
+    }
+
+```
+
+
+# Comments
+
+
+* URL: https://cmput404-socialdist-project.herokuapp.com/post/get_comments_from_post/<int:post_id>
+* GET: get all the comments under the post with provided post id.
+* Example:
+
+```
+{
+        "type": "comment",
+        "author": {
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        },
+        "post": 1,
+        "comment_body": "This is a comment",
+        "comment_created": "2021-12-03T15:44:06.662015-07:00",
+        "like": [
+            1
+        ],
+        "id": "466b2714-35a9-44b5-98f2-30d4d7eb5d25"
+    }
+```
+* URL: https://cmput404-socialdist-project.herokuapp.com/post/crud_comment/<int:comment_id>
+* PUT: replace the comment with the provided comment id.
+* DELETE: delete the comment with the provide comment id.
+
 * URL: https://cmput404-socialdist-project.herokuapp.com/authors/<int:User_id>/posts/<int:post_id>/comments
 * GET: Retrieves a list of comments of a specific post from the specified post author
 * PUT: Puts a comment on the specified post (Not implemented yet)
@@ -440,10 +403,39 @@ Returns JSON of all the posts on the server correctly formatted
         }
 ```
 
+* URL: https://cmput404-socialdist-project.herokuapp.com/post/manage_post_comment/<int:post_id>
+* POST: post a comment under the post with provided post id.
+* DELETE: delete all the comments under that post with provided post id.
 
-# Likes
+* URL: https://cmput404-socialdist-project.herokuapp.com/post/request_comment/<int:comment_id>
+* GET: get a comment with provided comment id.
+* Example:
+```
+{
+        "type": "comment",
+        "author": {
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        },
+        "post": 1,
+        "comment_body": "This is a comment",
+        "comment_created": "2021-12-03T15:44:06.662015-07:00",
+        "like": [
+            1
+        ],
+        "id": "466b2714-35a9-44b5-98f2-30d4d7eb5d25"
+    }
 
-
-# Comments
-
+```
 
