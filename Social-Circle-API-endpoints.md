@@ -47,7 +47,60 @@ Returns JSON of all the posts on the server correctly formatted
 * URL: //post/get_posts_from_user/<str:username>
 * GET: get all the posts from a particular user.
 ```
-
+{
+         "type": "post",
+         "id": 1,
+         "title": "test",
+         "content": "test",
+         "image": null,
+         "published": "2021-12-05T14:22:02.374468-07:00",
+         "author": {
+             "username": "admin",
+             "email": "admin@admin.ca",
+             "first_name": "",
+             "last_name": "",
+             "type": "author",
+             "id": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+             "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+             "host": "https://cmput404-socialdist-project.herokuapp.com/",
+             "displayName": "admin_user",
+             "github": "",
+             "bio": "bio for admin",
+             "profileImage": "/media/profile_picture/default_picture.png",
+             "user": 1
+         },
+         "shared_user": null,
+         "shared_on": null,
+         "privacy": "PUBLIC",
+         "contentType": "text/plain"
+     },
+{
+        "type": "post",
+        "id": 1,
+        "title": "PushEvent",
+        "text": "2021-12-03T06:26:37Z PushEvent 2021fallCMPUT404 2021fallCMPUT404/group-cmput404-project",
+        "image": null,
+        "pub_date": "2021-12-03T15:43:49.104331-07:00",
+        "author": {
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        },
+        "shared_user": null,
+        "shared_on": null,
+        "privacy": 0,
+        "contentType": "text/plain"
+    }
 
 
 
@@ -64,7 +117,33 @@ Returns JSON of all the posts on the server correctly formatted
 
 * Example:
 ```
-
+{
+         "type": "post",
+         "id": 1,
+         "title": "test",
+         "content": "test",
+         "image": null,
+         "published": "2021-12-05T14:22:02.374468-07:00",
+         "author": {
+             "username": "admin",
+             "email": "admin@admin.ca",
+             "first_name": "",
+             "last_name": "",
+             "type": "author",
+             "id": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+             "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+             "host": "https://cmput404-socialdist-project.herokuapp.com/",
+             "displayName": "admin_user",
+             "github": "",
+             "bio": "bio for admin",
+             "profileImage": "/media/profile_picture/default_picture.png",
+             "user": 1
+         },
+         "shared_user": null,
+         "shared_on": null,
+         "privacy": "PUBLIC",
+         "contentType": "text/plain"
+     }
 
 ```
 
@@ -78,7 +157,31 @@ Returns JSON of all the posts on the server correctly formatted
 * Example:
 
 ```
-
+{
+        "type": "comment",
+        "author": {
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        },
+        "post": 1,
+        "comment_body": "This is a comment",
+        "comment_created": "2021-12-03T15:44:06.662015-07:00",
+        "like": [
+            1
+        ],
+        "id": "466b2714-35a9-44b5-98f2-30d4d7eb5d25"
+    }
 ```
 
 
@@ -90,7 +193,31 @@ Returns JSON of all the posts on the server correctly formatted
 * GET: get a comment with provided comment id.
 * Example:
 ```
-
+{
+        "type": "comment",
+        "author": {
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        },
+        "post": 1,
+        "comment_body": "This is a comment",
+        "comment_created": "2021-12-03T15:44:06.662015-07:00",
+        "like": [
+            1
+        ],
+        "id": "466b2714-35a9-44b5-98f2-30d4d7eb5d25"
+    }
 
 ```
 
@@ -104,7 +231,28 @@ Returns JSON of all the posts on the server correctly formatted
 * Example:
 
 ```
-
+{
+        "type": "like",
+        "user": {
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        },
+        "liked_object": "post/PushEvent/comments/15ba83fc-b52c-497a-aa11-fbd65bcda967",
+        "object": "https://cmput404-socialdist-project.herokuapp.com/author/1/post/1",
+        "@context": "https://cmput404-socialdist-project.herokuapp.com/post/feed",
+        "summary": "1 Likes your post"
+    }
 
 ```
 
@@ -118,7 +266,28 @@ Returns JSON of all the posts on the server correctly formatted
 * Example:
 
 ```
-
+{
+        "type": "like",
+        "user": {
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        },
+        "liked_object": "post/PushEvent/comments/15ba83fc-b52c-497a-aa11-fbd65bcda967",
+        "object": "https://cmput404-socialdist-project.herokuapp.com/author/1/post/1",
+        "@context": "https://cmput404-socialdist-project.herokuapp.com/post/feed",
+        "summary": "1 Likes your post"
+    }
 
 ```
 
@@ -135,14 +304,42 @@ Returns JSON of all the posts on the server correctly formatted
 * DELETE: Delete a user
 * Example:
 ```
-
+{
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        }
 ```
 
 * URL: https://cmput404-socialdist-project.herokuapp.com/authors/userGet/<int:User_id>/
 * GET: Retrieves a specific user
 * Example:
 ```
-
+{
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        }
 ```
 
 
@@ -154,7 +351,21 @@ Returns JSON of all the posts on the server correctly formatted
 * GET: Retrieve a list of followers of user
 * Example:
 ```
-
+[{
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        }]
 ```
 
 
@@ -162,7 +373,21 @@ Returns JSON of all the posts on the server correctly formatted
 * GET: Retrieve a list the user is following
 * Example:
 ```
-
+[{
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        }]
 ```
 
 
@@ -170,7 +395,21 @@ Returns JSON of all the posts on the server correctly formatted
 * GET: Retrieves if the foreign_id user is following user
 * Example:
 ```
-
+{
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        }
 ```
 
 
@@ -184,7 +423,21 @@ Returns JSON of all the posts on the server correctly formatted
 * PUT: Puts a comment on the specified post (Not implemented yet)
 * Example:
 ```
-
+{
+            "username": "1",
+            "email": "1@ualberta.ca",
+            "first_name": "1",
+            "last_name": "1",
+            "type": "author",
+            "id": 1,
+            "url": "https://cmput404-socialdist-project.herokuapp.com/author/1",
+            "host": "https://cmput404-socialdist-project.herokuapp.com/",
+            "displayName": "1",
+            "github": "JohnChen97",
+            "bio": "1",
+            "profileImage": "/media/profile_picture/default_picture.png",
+            "user": 1
+        }
 ```
 
 
